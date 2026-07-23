@@ -1,0 +1,6 @@
+{
+  "name": "LEXIUM DOCENTIS",
+  "description": "Sistema LEXIUM DOCENTIS para gestão, mapeamento e qualificação docente com extração multimodal via OCR AI, mapeamento em Educação Especial e relatórios em PDF.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
